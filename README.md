@@ -1,3 +1,12 @@
+This repository holds the Sustainable Botanics React Native app and, in [`website/`](website/), the static brand website.
+
+The website is plain HTML, CSS, and JavaScript. Preview it with:
+
+```bash
+cd website
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
